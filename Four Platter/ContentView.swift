@@ -70,10 +70,10 @@ func refresh_button(contentView: ContentView) -> some View {
             Text("Load new selection")
         } icon: {
             Image(systemName: "arrow.clockwise")
-                .padding()
         }
     }.labelStyle(IconOnlyLabelStyle())
-     .buttonStyle(.borderedProminent)
+        .buttonStyle(.borderedProminent)
+        .buttonBorderShape(.capsule) // for pre-iOS 26
 }
 
 func grant_permissions_view() -> some View {
