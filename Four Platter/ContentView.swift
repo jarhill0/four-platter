@@ -73,6 +73,7 @@ func refresh_button(contentView: ContentView) -> some View {
                 .padding()
         }
     }.labelStyle(IconOnlyLabelStyle())
+     .buttonStyle(.borderedProminent)
 }
 
 func grant_permissions_view() -> some View {
